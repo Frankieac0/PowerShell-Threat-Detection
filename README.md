@@ -137,15 +137,29 @@ The detection currently covers three discovery techniques and requires additiona
 
 The Splunk alert action uses a fixed High severity, while the search results calculate severity dynamically.
 
+The throttle can also suppress new activity with the same host, user and severity within its configured window; the exact expiration boundary and production coverage were not established by the lab.
+
 ## Screenshots and Supporting Evidence
 
-Supporting screenshots, SPL queries, and technical documentation will be added to this repository.
+The [screenshot evidence index](screenshots/README.md) includes 19 labeled and privacy-reviewed lab images, organized into logging and data collection, behavioral detection, and alert validation.
+
+**Key evidence:**
+
+- [PowerShell event ingestion](screenshots/34_powershell_event_ingestion.png)
+- [MITRE ATT&CK technique mapping](screenshots/46_mitre_attack_technique_mapping.png)
+- [Multi-episode behavioral detection](screenshots/53_multi_episode_detection_validation.png)
+- [Scheduled alert configuration](screenshots/57_scheduled_alert_configuration.png)
+- [Scheduler execution and suppression](screenshots/59_scheduler_execution_and_suppression.png)
+- [Trigger history](screenshots/60_trigger_history.png)
+- [Fresh activity detected by second alert](screenshots/61_fresh_activity_second_alert.png)
+
+The controlled test showed eight successful scheduled searches, two alert firings and six suppressed duplicate notifications. Standalone SPL query files and the detailed investigation report remain to be added.
 
 ## Project Status
 
 Technical implementation and lab validation completed.
 
-Portfolio documentation in progress.
+Screenshot evidence organized and uploaded; remaining portfolio documentation is in progress.
 
 ## Disclaimer
 
